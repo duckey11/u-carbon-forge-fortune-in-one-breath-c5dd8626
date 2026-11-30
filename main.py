@@ -7,7 +7,7 @@ writes the exact same bytes to /output/entry.txt.
 
 import os
 
-FORTUNE = "Your notifications can wait; the rice on the stove cannot."
+FORTUNE = "Your pings can wait; the rice on the stove cannot."
 
 OUTPUT_PATH = "/output/entry.txt"
 
